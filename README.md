@@ -131,7 +131,6 @@ CREATE TABLE mangas (
    ```javascript
    'newsource': {
      baseUrl: 'https://newsource.com',
-     endpoints: ['', '/latest', '/updates']
    }
    ```
 
