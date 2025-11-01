@@ -144,7 +144,7 @@ async function updateManga(scrapedChapter) {
     }
 
     if (!mangas || mangas.length === 0) {
-      console.log(`ℹ️  No matching manga found for "${title}" from ${source}`);
+    //   console.log(`ℹ️  No matching manga found for "${title}" from ${source}`);
       return false;
     }
 
@@ -158,6 +158,7 @@ async function updateManga(scrapedChapter) {
     if (chapter > manga.latest_chapter) {
       console.log(`📈 New chapter: "${manga.title}" ${manga.latest_chapter} → ${chapter}`);
       updateData.latest_chapter = chapter;
+      updateData.chapter_url = url;
       
       const { error: updateError } = await supabase
         .from('mangas')
