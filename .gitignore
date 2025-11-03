@@ -9,3 +9,4 @@ build/
 coverage/
 npm-debug.log*
 yarn-debug.log*
+rls.sql
